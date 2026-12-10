@@ -1,0 +1,8 @@
+
+NOVA FUNCIONALIDADE DO SISTEMA
+
+Foi implementada uma funcionalidade para cadastrar e consultar produtos.
+
+O sistema armazena o nome do produto e sua quantidade disponível.
+
+Alteração realizada durante a aula prática de Gerenciamento de Configuração.
